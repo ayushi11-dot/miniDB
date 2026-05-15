@@ -194,5 +194,5 @@ This project is inspired by how real database engines structure their core compo
 
 ## Author
 
-Ayushi Agarwal
+Ayushi Agrawal
 B.Tech Computer Science
